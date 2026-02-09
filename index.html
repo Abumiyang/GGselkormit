@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGsel — Маркетплейс для геймеров</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f1419;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        /* Контейнер для всего контента */
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            position: relative;
+            text-align: center;
+        }
+        
+        /* Картинка-макет */
+        .main-image {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            display: block;
+            margin: 0 auto 30px;
+        }
+        
+        /* Основная кнопка поверх картинки */
+        .main-button {
+            position: absolute;
+            background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+            color: white;
+            padding: 18px 45px;
+            font-size: 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(108, 92, 231, 0.4);
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            z-index: 100;
+        }
+        
+        .main-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(108, 92, 231, 0.6);
+            background: linear-gradient(90deg, #5a4fcf, #8a7fd9);
+        }
+        
+        /* Для мобильных - кнопка под картинкой */
+        .mobile-button {
+            display: none;
+            background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+            color: white;
+            padding: 18px 45px;
+            font-size: 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 30px;
+            transition: transform 0.3s;
+        }
+        
+        /* Текст описания */
+        .description {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        
+        .description h1 {
+            color: #6c5ce7;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .feature {
+            background: rgba(108, 92, 231, 0.1);
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(108, 92, 231, 0.3);
+        }
+        
+        /* Инструкция по настройке */
+        .setup-guide {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 30px;
+            font-size: 14px;
+            max-width: 600px;
+            text-align: left;
+        }
+        
+        @media (max-width: 768px) {
+            .main-button {
+                display: none;
+            }
+            
+            .mobile-button {
+                display: inline-block;
+            }
+            
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .main-image {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Картинка макета -->
+        <img src="image.png" alt="GGsel Маркетплейс" class="main-image" id="mainImage">
+        
+        <!-- Кнопка поверх картинки (настраивайте координаты!) -->
+        <a href="https://gglead.org/ggsel3/?flow=11220" 
+           target="_blank"
+           class="main-button"
+           id="floatingButton"
+           style="top: 350px; left: 50%; transform: translateX(-50%);">
+           🎮 Перейти на GGsel →
+        </a>
+        
+        <!-- Описание -->
+        <div class="description">
+            <h1>🎮 GGsel — Безопасный маркетплейс для геймеров</h1>
+            <p>Ваш надёжный партнёр в мире игровых ценностей. Моментальные сделки, гарантия безопасности и лучшие цены на рынке.</p>
+            
+            <div class="features">
+                <div class="feature">⚡ Мгновенная доставка</div>
+                <div class="feature">🛡️ Гарант сделки</div>
+                <div class="feature">💰 Лучшие цены</div>
+                <div class="feature">📞 Поддержка 24/7</div>
+            </div>
+        </div>
+        
+        <!-- Кнопка для мобильных (под картинкой) -->
+        <a href="https://gglead.org/ggsel3/?flow=11220" 
+           target="_blank"
+           class="mobile-button">
+           🎮 Перейти на GGsel →
+        </a>
+    </div>
+    
+    <!-- Инструкция -->
+    <div class="setup-guide">
+        <strong>🎯 Как настроить положение кнопки:</strong><br>
+        1. Откройте страницу в браузере<br>
+        2. Нажмите <strong>Alt+E</strong> для режима настройки<br>
+        3. Используйте <strong>стрелки ← ↑ ↓ →</strong> для перемещения кнопки<br>
+        4. Нажмите <strong>Alt+S</strong> для увеличения/уменьшения размера<br>
+        5. Когда кнопка будет на нужном месте — готово!
+    </div>
+    
+    <script>
+        // Режим настройки положения кнопки
+        let isEditMode = false;
+        let buttonSize = 1;
+        
+        document.addEventListener('keydown', function(e) {
+            const button = document.getElementById('floatingButton');
+            
+            // Alt+E - включить/выключить режим настройки
+            if (e.altKey && e.key === 'e') {
+                isEditMode = !isEditMode;
+                if (isEditMode) {
+                    button.style.outline = '3px dashed #ffeb3b';
+                    button.style.background = 'rgba(255, 0, 0, 0.7)';
+                    console.log('🛠 Режим настройки ВКЛЮЧЕН');
+                } else {
+                    button.style.outline = 'none';
+                    button.style.background = 'linear-gradient(90deg, #6c5ce7, #a29bfe)';
+                    console.log('✅ Режим настройки ВЫКЛЮЧЕН');
+                }
+                e.preventDefault();
+            }
+            
+            // Alt+S - изменить размер кнопки
+            if (e.altKey && e.key === 's') {
+                buttonSize = buttonSize === 1 ? 1.2 : 1;
+                button.style.transform = `translateX(-50%) scale(${buttonSize})`;
+                console.log(`📏 Размер кнопки: ${buttonSize * 100}%`);
+                e.preventDefault();
+            }
+            
+            // Стрелки для перемещения (только в режиме редактирования)
+            if (isEditMode) {
+                let top = parseInt(button.style.top) || 350;
+                let left = parseInt(button.style.left.replace('%', '')) || 50;
+                
+                switch(e.key) {
+                    case 'ArrowUp':
+                        top -= 10;
+                        break;
+                    case 'ArrowDown':
+                        top += 10;
+                        break;
+                    case 'ArrowLeft':
+                        left -= 1;
+                        break;
+                    case 'ArrowRight':
+                        left += 1;
+                        break;
+                }
+                
+                button.style.top = top + 'px';
+                button.style.left = left + '%';
+                
+                // Показываем текущие координаты
+                if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) {
+                    console.log(`📍 Координаты: top=${top}px, left=${left}%`);
+                    e.preventDefault();
+                }
+            }
+        });
+        
+        // Автоматическая настройка под размер картинки
+        window.addEventListener('load', function() {
+            const img = document.getElementById('mainImage');
+            const button = document.getElementById('floatingButton');
+            
+            img.onload = function() {
+                // Размещаем кнопку по умолчанию внизу картинки
+                const imgHeight = img.offsetHeight;
+                button.style.top = (imgHeight - 80) + 'px';
+                console.log('🖼️ Картинка загружена, кнопка размещена');
+            };
+            
+            // Если картинка уже загружена
+            if (img.complete) {
+                img.onload();
+            }
+        });
+    </script>
+</body>
+</html>
